@@ -1,4 +1,4 @@
-# BlueTeam-Notes-and-Guides
+# Windows-DFIR-Lab
 
 ## Overview
 
